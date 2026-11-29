@@ -13,6 +13,7 @@ brew install lthiagol/tap/<formula>
 | Formula | What |
 |---------|------|
 | [andre](https://github.com/lthiagol/andre) | Dotfile managing TUI using stow |
+| [coding-crew](https://github.com/lthiagol/coding-crew) | Task management for coding agents, with TUIs for the work and the flow |
 | [frond](https://github.com/lthiagol/Frond) | Terminal viewer for Obsidian based on leaf |
 | [lazybrew](https://github.com/lthiagol/lazybrew) | Lazy TUI for Homebrew |
 | [lazymoshi](https://github.com/lthiagol/lazymoshi) | Lazy TUI for moshi-hook |
