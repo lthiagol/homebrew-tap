@@ -8,12 +8,13 @@ class CodingCrew < Formula
   depends_on "rust" => :build
 
   def install
-    # One build of the three binaries, on every core.
+    # Every core, no LTO, one shared target: the crates' common deps build once.
     ENV["CARGO_PROFILE_RELEASE_CODEGEN_UNITS"] = "16"
     ENV["CARGO_PROFILE_RELEASE_LTO"] = "false"
-    system "cargo", "build", "--release", "--locked",
-           "-p", "coding-crew-talita", "-p", "coding-crew-raul", "-p", "coding-crew-hugo"
-    bin.install "target/release/talita", "target/release/raul", "target/release/hugo"
+    ENV["CARGO_TARGET_DIR"] = buildpath/"target"
+    %w[talita raul hugo].each do |crate|
+      system "cargo", "install", *std_cargo_args(path: "crates/#{crate}")
+    end
   end
 
   test do
