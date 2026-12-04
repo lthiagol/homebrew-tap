@@ -1,8 +1,8 @@
 class CodingCrew < Formula
   desc "Task management for coding agents, with TUIs for the work and the flow"
   homepage "https://github.com/lthiagol/coding-crew"
-  url "https://github.com/lthiagol/coding-crew/archive/refs/tags/v0.1.10.tar.gz"
-  sha256 "ca538025c448ca49ba462c5db791aca694de9a5b12910c92ba617be166fe8dc4"
+  url "https://github.com/lthiagol/coding-crew/archive/refs/tags/v0.1.11.tar.gz"
+  sha256 "fc59510a90934fcd4fd82ad959d031e45e909f2cbd36cf2226f15a4b0fd248eb"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
