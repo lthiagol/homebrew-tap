@@ -2,7 +2,7 @@ class Lazybrew < Formula
   desc "Lazy TUI for Homebrew"
   homepage "https://github.com/lthiagol/lazybrew"
   url "https://github.com/lthiagol/lazybrew/archive/refs/tags/v1.2.1.tar.gz"
-  sha256 "f761a2b68b03069f254ce1404978c103be180123fc03aaa56ca2571233926932"
+  sha256 "b33eb09a67e084beedfaca5bbf74a2ee0ee03ea7aea012cf35a9e503f6566961"
   license "MIT"
 
   depends_on "go" => :build
