@@ -1,20 +1,17 @@
 class Andre < Formula
-  desc "Dotfile managing TUI using stow"
+  desc "Dotfile manager with a terminal interface"
   homepage "https://github.com/lthiagol/andre"
-  url "https://github.com/lthiagol/andre/archive/refs/tags/v1.0.0-rc1.tar.gz"
-  sha256 "fdc9126a3c1996c06e9e3b53ca586323a7fcf8b999e169afd5c93130f13c8ba7"
+  url "https://github.com/lthiagol/andre/archive/refs/tags/v2.1.1.tar.gz"
+  sha256 "5bcce8b161b9d664e52cb0a7f6c5ad417b664ce2ab06e6f1e7efa9f520d657a9"
   license "MIT"
 
-  depends_on "rust" => :build
-
-  # GNU Stow is optional: the default native engine needs no external
-  # binary. It is only required when global.engine is set to "stow".
+  depends_on "go" => :build
 
   def install
-    system "cargo", "install", "--locked", "--root", prefix, "--path", "andre"
+    system "go", "build", *std_go_args(ldflags: "-s -w -X main.version=v#{version}"), "./cmd/andre"
   end
 
   test do
-    system bin/"andre", "--help"
+    assert_match "v#{version}", shell_output("#{bin}/andre --version")
   end
 end
