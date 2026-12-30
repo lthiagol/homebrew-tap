@@ -1,8 +1,8 @@
 class Seagull < Formula
   desc "GitOps for docker hosts, in your terminal"
   homepage "https://github.com/lthiagol/seagull"
-  url "https://github.com/lthiagol/seagull/archive/refs/tags/v0.18.1.tar.gz"
-  sha256 "89a541ab2bc7887e48c4d4fae1405d1308b53ec8f0d67c8836df66ec1cc1a60d"
+  url "https://github.com/lthiagol/seagull/archive/refs/tags/v0.18.2.tar.gz"
+  sha256 "02cd1b3000a9140771b2ba9e4a7790570f907dc85e4f54270b529e388c4709cb"
   license "MIT"
 
   depends_on "go" => :build
